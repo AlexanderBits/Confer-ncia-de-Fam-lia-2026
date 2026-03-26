@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conferência de Família - CEMAD/RJ</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Playfair+Display:wght@700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <div class="containerHeader">
+            <h1>CONVENÇÃO CEMAD/RJ</h1>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero">
+            <div class="poster-container">
+                <img src="assets/poster.pnG.jpeg" alt="Cartaz da Conferência" id="mainPoster">
+            </div>
+            <div class="hero-content">
+                <h2>"Invista no seu ministério e na sua família."</h2>
+                <div class="investment-card">
+                    <p class="price">R$ 199,00</p>
+                    <p class="details">Incluso: café, almoço e coffee break.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Registration Form -->
+        <section id="registration">
+            <div class="form-card">
+                <h3>Faça sua Inscrição</h3>
+                <p>Preencha os dados abaixo para garantir sua vaga.</p>
+                <form id="registrationForm">
+                    <div class="input-group">
+                        <label for="nome">Nome Completo</label>
+                        <input type="text" id="nome" name="nome" required placeholder="Seu nome completo">
+                    </div>
+                    <div class="input-group">
+                        <label for="email">E-mail</label>
+                        <input type="email" id="email" name="email" required placeholder="seu@email.com">
+                    </div>
+                    <div class="input-group">
+                        <label for="whatsapp">Telefone/WhatsApp</label>
+                        <input type="tel" id="whatsapp" name="whatsapp" required placeholder="(00) 00000-0000">
+                    </div>
+                    <div class="input-group">
+                        <label for="funcao">Função na Igreja</label>
+                        <input type="text" id="funcao" name="funcao" required
+                            placeholder="Ex: Pastor, Diácono, Líder...">
+                    </div>
+                    <div class="input-group">
+                        <label for="igreja">Nome da Igreja</label>
+                        <input type="text" id="igreja" name="igreja" required placeholder="Nome da sua congregação">
+                    </div>
+                    <div class="input-group">
+                        <label for="pastor">Nome do Pastor</label>
+                        <input type="text" id="pastor" name="pastor" required placeholder="Seu pastor presidente">
+                    </div>
+                    <button type="submit" class="btn-primary">GERAR DADOS PARA PAGAMENTO</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- Payment Section (Hidden initially) -->
+        <section id="payment" class="hidden">
+            <div class="payment-card">
+                <h3>Sua pré-inscrição foi realizada!</h3>
+                <p class="payment-intro">Para garantir sua vaga, efetue o pagamento abaixo:</p>
+
+                <div class="payment-methods">
+                    <div class="method">
+                        <h4>PIX (CNPJ)</h4>
+                        <p class="copy-text">34.697.217/0001-14</p>
+                        <button class="btn-copy" data-copy="34697217000114">Copiar CNPJ</button>
+                    </div>
+
+                    <div class="method">
+                        <h4>PIX (E-mail)</h4>
+                        <p class="copy-text">DIRETORIACEMAD@GMAIL.COM</p>
+                        <button class="btn-copy" data-copy="DIRETORIACEMAD@GMAIL.COM">Copiar E-mail</button>
+                    </div>
+
+                    <div class="method">
+                        <h4>Bradesco (237)</h4>
+                        <p>Ag: 0279 | CC: 622124-6</p>
+                        <p>Favorecido: CEMAD/RJ.</p>
+                    </div>
+                </div>
+
+                <div class="qrcode-container">
+                    <img src="assets/qrcode.pnG.png" alt="QR Code PIX" id="pixQr">
+                    <p>Escaneie o QR Code no app do seu banco</p>
+                </div>
+
+                <div class="cta-final">
+                    <a href="https://wa.me/5521997400341?text=Olá! Acabei de me inscrever na Conferência de Família e estou enviando meu comprovante de pagamento."
+                        target="_blank" class="btn-whatsapp">
+                        CLIQUE AQUI PARA ENVIAR O COMPROVANTE
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 CONVENÇÃO CEMAD/RJ - Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
